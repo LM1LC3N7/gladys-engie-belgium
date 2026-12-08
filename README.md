@@ -87,3 +87,5 @@ Apache-2.0 (`LICENSE`). The logic ported from aioengiebelgium and
 hass-engie-be remains under its MIT license, reproduced in full in
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) (also shipped in the Docker
 image).
+
+ENGIE and its logo are trademarks of ENGIE. This integration is unofficial and is not affiliated with, endorsed or sponsored by ENGIE.

@@ -183,6 +183,7 @@
 - **Saving new credentials** lifts a password refusal.
 - **An empty answer of the contracts** teaches nothing: the guess of the
   meters stays possible.
+- 2026-12-08 — Logo: forbidden; the terms of use https://www.engie.be/nl/gebruiksvoorwaarden/ name the logos expressly (reproduction needs prior written permission of ENGIE); the header logo is a CSS background, no image file. Trademark notice kept. Holder read in those terms: ENGIE (footer: © Electrabel nv).
 
 ## Ideas
 

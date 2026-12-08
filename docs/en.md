@@ -122,3 +122,5 @@ your contract in the energy monitoring if you want the cost.
 Logic ported from [aioengiebelgium](https://github.com/DaanVervacke/aioengiebelgium)
 and [hass-engie-be](https://github.com/DaanVervacke/hass-engie-be), by Daan
 Vervacke (MIT license, see `THIRD_PARTY_NOTICES.md`).
+
+ENGIE and its logo are trademarks of ENGIE. This integration is unofficial and is not affiliated with, endorsed or sponsored by ENGIE.

@@ -90,3 +90,5 @@ de vertraging van ENGIE; tijdzone Europe/Brussels.
 Logica overgenomen van [aioengiebelgium](https://github.com/DaanVervacke/aioengiebelgium)
 en [hass-engie-be](https://github.com/DaanVervacke/hass-engie-be), door Daan
 Vervacke (MIT-licentie, zie `THIRD_PARTY_NOTICES.md`).
+
+ENGIE en het logo ervan zijn merken van ENGIE. Deze integratie is niet officieel, heeft geen banden met ENGIE en is niet goedgekeurd door ENGIE.

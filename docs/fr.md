@@ -130,3 +130,5 @@ le coût.
 Logique portée de [aioengiebelgium](https://github.com/DaanVervacke/aioengiebelgium)
 et de [hass-engie-be](https://github.com/DaanVervacke/hass-engie-be), par Daan
 Vervacke (licence MIT, voir `THIRD_PARTY_NOTICES.md`).
+
+ENGIE et son logo sont des marques d'ENGIE. Cette intégration est non officielle, sans lien avec ENGIE ni approuvée par ENGIE.
