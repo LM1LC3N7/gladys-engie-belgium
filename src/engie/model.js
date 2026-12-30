@@ -18,6 +18,8 @@
 //   monthlyAmount, nextPartialInvoiceDate } }.
 // -----------------------------------------------------------------------------
 
+import { dateFormatter } from '../dateFormatter.js';
+
 const DAY = 24 * 60 * 60_000;
 const round = (value, digits = 6) => Math.round(value * 10 ** digits) / 10 ** digits;
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
@@ -46,7 +48,7 @@ export function dateOf(value) {
 
 /** The local calendar date (YYYY-MM-DD) of an instant in a time zone. */
 export function localDate(t, timeZone) {
-  return new Intl.DateTimeFormat('en-CA', {
+  return dateFormatter('en-CA', {
     timeZone,
     year: 'numeric',
     month: '2-digit',
